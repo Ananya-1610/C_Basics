@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main()
 {
-    int a,b,i,x,y,pdt,j,n;
+    int a,b,i,pdt,j,n,x,y;
     printf("Enter a:");
     scanf("%d",&a);
     printf("Enter b:");
@@ -9,7 +9,10 @@ int main()
     x=a;
     y=b;
     while(a>0 && b>0)
-        {n=(a>b)?a:b;
+        {if ((a>b))
+            n=a;
+        else
+            n=b;
         break;}
     pdt=1;
 
